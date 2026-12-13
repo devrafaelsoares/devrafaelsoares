@@ -10,7 +10,7 @@ I care about clean architecture, well-designed messaging, and understanding the 
 
 ## What I'm working on
 
-- [**Radar DOU**](https://github.com/devrafaelsoares/radar-dou): collects Brazil's official gazette every day from the government's open data feed and indexes each act in Postgres with BM25 and local embeddings. Next up: hybrid search, alerts for interests written in plain language, a Telegram bot and an MCP server. Python, ParadeDB, pgvector.
+- [**Grifo**](https://github.com/devrafaelsoares/grifo): collects Brazil's official gazette every day from the government's open data feed and indexes each act in Postgres with BM25 and local embeddings. Next up: hybrid search, alerts for interests written in plain language, a Telegram bot and an MCP server. Python, ParadeDB, pgvector.
 - **Sofia**: AI agents that schedule appointments, sell and close orders on WhatsApp and Instagram, backed by a dashboard with scheduling, order tracking, catalog and CRM. A product of my own, still in development, built as 7 FastAPI microservices talking over RabbitMQ, with RAG on a vector database.
 
 ## Featured projects
